@@ -67,12 +67,19 @@ const [content, setContent] = useState("")  // editor content field
 
 ## Reflection
 **Project:** Markdown Blog Editor
+
 **Date completed:** 17/05/2026
+
 **What I built:** A markdown blog editor with live preview, post management, and localStorage persistence
+
 **Main concepts learned:** react-markdown library, @tailwindcss/typography, live rendering, edit vs create logic, word count
+
 **What was hardest:** The live preview section — rendering markdown simultaneously as you type
+
 **What I'd do differently:** Add better design and styling
+
 **Feature I added myself:** Live word count below the editor
+
 **Time taken:** 4 days
 
 ## Live Demo
